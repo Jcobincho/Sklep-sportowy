@@ -1,0 +1,22 @@
+export const products = [
+  { id: 1, name: "Piłka Nożna Pro", price: 120, category: "Piłka nożna", image: "⚽" },
+  { id: 2, name: "Buty do biegania", price: 299, category: "Bieganie", image: "👟" },
+  { id: 3, name: "Rakieta Tenisowa", price: 450, category: "Tenis", image: "🎾" },
+  { id: 4, name: "Kij Baseballowy", price: 150, category: "Baseball", image: "⚾" },
+  { id: 5, name: "Koszulka Termo", price: 90, category: "Odzież", image: "👕" },
+  { id: 6, name: "Hantle 5kg", price: 80, category: "Siłownia", image: "🏋️" },
+  { id: 7, name: "Mata do jogi", price: 60, category: "Fitness", image: "🧘" },
+  { id: 8, name: "Kask Rowerowy", price: 180, category: "Rower", image: "🚴" },
+  { id: 9, name: "Okulary Pływackie", price: 45, category: "Pływanie", image: "🥽" },
+  { id: 10, name: "Piłka do Kosza", price: 110, category: "Koszykówka", image: "🏀" },
+  { id: 11, name: "Narty Zjazdowe", price: 1200, category: "Zimowe", image: "🎿" },
+  { id: 12, name: "Rękawice Bokserskie", price: 160, category: "Boks", image: "🥊" },
+  { id: 13, name: "Deskorolka", price: 220, category: "Skate", image: "🛹" },
+  { id: 14, name: "Bidon Sportowy", price: 30, category: "Akcesoria", image: "🥤" },
+  { id: 15, name: "Stoper", price: 50, category: "Elektronika", image: "⏱️" },
+  { id: 16, name: "Siatka do Siatkówki", price: 200, category: "Siatkówka", image: "🏐" },
+  { id: 17, name: "Kij Golfowy", price: 350, category: "Golf", image: "⛳" },
+  { id: 18, name: "Łyżwy Figurowe", price: 280, category: "Zimowe", image: "⛸️" },
+  { id: 19, name: "Plecak Górski", price: 320, category: "Turystyka", image: "🎒" },
+  { id: 20, name: "Bramka Piłkarska", price: 400, category: "Piłka nożna", image: "🥅" }
+];

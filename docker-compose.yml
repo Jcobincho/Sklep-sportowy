@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  sklep-react:
+    build: .
+    container_name: react-sklep-container
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./src:/app/src
+      - ./public:/app/public
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - CI=true
+    restart: always
